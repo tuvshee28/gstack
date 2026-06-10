@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sunshine Kindergarten</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌻</text></svg>" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-icon">🌻</span>
+      <div>
+        <div class="brand-name">Sunshine</div>
+        <div class="brand-sub">Kindergarten</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#/dashboard" data-route="dashboard">📊 Dashboard</a>
+      <a href="#/children" data-route="children">🧒 Children</a>
+      <a href="#/attendance" data-route="attendance">📋 Attendance</a>
+      <a href="#/groups" data-route="groups">🏠 Groups</a>
+      <a href="#/teachers" data-route="teachers">👩‍🏫 Teachers</a>
+    </nav>
+  </aside>
+
+  <main id="main"></main>
+
+  <div id="modal-backdrop" class="modal-backdrop hidden">
+    <div class="modal" role="dialog" aria-modal="true">
+      <h2 id="modal-title"></h2>
+      <form id="modal-form"></form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
